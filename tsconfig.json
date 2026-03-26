@@ -10,7 +10,7 @@
     "outDir": "build",
     "rootDir": "src",
     "lib": ["ESNext"],
-    "types": ["google-apps-script"]
+    "types": ["google-apps-script", "jest"]
   },
   "include": ["src"],
   "files": ["src/index.ts"]

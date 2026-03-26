@@ -5,19 +5,23 @@
     "deploy": "npm run push && clasp deploy",
     "lint": "eslint",
     "format": "prettier . --write",
-    "login": "clasp login"
+    "login": "clasp login",
+    "test": "jest"
   },
   "license": "GPL",
   "devDependencies": {
     "@google/clasp": "^2.5.0",
     "@types/google-apps-script": "^1.0.100",
+    "@types/jest": "^30.0.0",
     "@typescript-eslint/eslint-plugin": "^8.56.1",
     "@typescript-eslint/parser": "^8.56.1",
     "eslint": "^8.57.1",
     "eslint-config-prettier": "^10.1.5",
     "eslint-plugin-googleappsscript": "^1.0.5",
     "gas-webpack-plugin": "^2.6.0",
+    "jest": "^30.3.0",
     "prettier": "^3.5.3",
+    "ts-jest": "^29.4.6",
     "typescript": "^5.8.3",
     "webpack": "^5.105.3",
     "webpack-cli": "^4.10.0"
